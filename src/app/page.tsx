@@ -242,7 +242,7 @@ export default function Home() {
         />
 
         <ParallaxSection 
-          image="/assets/Dreamy-Café-Moments.webp"
+          image="/assets/Dreamy-Cafe-Moments.webp"
           // subtitle="The House"
           subtitle="DEMI-FINE JEWELLERY"
           title={<>Carry delicate petals <br className="hidden lg:hidden" /> through still hours.</>}

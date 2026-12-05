@@ -488,7 +488,7 @@ export default function Collection() {
         </div>
 
         {/* CONTENT — below image on mobile, left on desktop */}
-        <div className="order-2 flex flex-col items-center scale-y-90 text-center lg:order-1 lg:py-10 w-85 ml-2">
+        <div className="order-2 flex flex-col items-center scale-y-90 text-center lg:order-1 lg:py-10 w-85 ml-3.5">
 
           <p className="hidden mb-5 font-lato text-[10px] tracking-[0.3em] uppercase text-[#A9957E]">
             A Little World of Ruhava
@@ -644,7 +644,7 @@ export default function Collection() {
         </div>
 
         {/* CONTENT — below image on mobile, left on desktop */}
-        <div className="order-2 flex flex-col items-center scale-y-90 text-center lg:order-1 lg:py-10 w-85 lg:ml-15">
+        <div className="order-2 flex flex-col items-center scale-y-90 text-center lg:order-1 lg:py-10 w-85 ml-3.5 lg:ml-15">
 
           <p className="hidden mb-5 font-lato text-[10px] tracking-[0.3em] uppercase text-[#A9957E]">
             A Little World of Ruhava
