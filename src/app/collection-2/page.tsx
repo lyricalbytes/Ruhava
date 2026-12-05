@@ -181,7 +181,7 @@ export default function Collection() {
     
       <div className="relative w-full max-w-8xl mx-auto aspect-10/16 hidden lg:block -mt-px  md:aspect-13/5 lg:w-full mb-12">
               <Image 
-              src="/assets/Hanok-Sunset-Over-Seoul-Cityscape.png"
+              src="/assets/Hanok-Sunset-Over-Seoul-Cityscape.webp"
               alt="The First Soul"
               fill
               sizes="100vw"

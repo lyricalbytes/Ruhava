@@ -218,7 +218,7 @@ export default function Home() {
           // image="/assets/navratri-campaign.webp"
           // image="/assets/Celebrations.webp"
           // image="/assets/Quiet-Chapter-Solid-Perfume-Still-Life.png"
-          image="/assets/Designer-5-2.jpeg"
+          image="/assets/Designer-5-2.webp"
           // subtitle="The First Soul"
           // subtitle="LA COLLECTION LITTÉRAIRE"
           subtitle="FRAGRANCE"
@@ -233,7 +233,7 @@ export default function Home() {
         />
 
         <ParallaxSection 
-          image="/assets/website-banner-image-november.png"
+          image="/assets/website-banner-image-november.webp"
           // subtitle="The House"
           subtitle="DISCOVERY COFFRET"
           title={<>Bottled memories for <br className="hidden lg:hidden" /> your favourite people.</>}
@@ -242,7 +242,7 @@ export default function Home() {
         />
 
         <ParallaxSection 
-          image="/assets/Dreamy-Café-Moments.png"
+          image="/assets/Dreamy-Café-Moments.webp"
           // subtitle="The House"
           subtitle="DEMI-FINE JEWELLERY"
           title={<>Carry delicate petals <br className="hidden lg:hidden" /> through still hours.</>}
@@ -251,7 +251,7 @@ export default function Home() {
         />
 
         <ParallaxSection 
-          image="/assets/misty-ranch-morning-hoodie-2.png"
+          image="/assets/misty-ranch-morning-hoodie-2.webp"
           // subtitle="The House"
           subtitle="FASHION"
           title={<>Wrap yourself in <br className="hidden lg:hidden" /> unspoken, heavy grace.</>}

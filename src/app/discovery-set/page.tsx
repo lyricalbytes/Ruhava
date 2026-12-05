@@ -140,7 +140,7 @@ export default function Reserve() {
     //   alt: "The First Soul - Front View"
     // },
     {
-      src: "/assets/Elegant-Burgundy-Discovery-Coffret-Packaging.png",
+      src: "/assets/Elegant-Burgundy-Discovery-Coffret-Packaging.webp",
       alt: "The First Soul - Front View"
     },
     // {
@@ -148,7 +148,7 @@ export default function Reserve() {
     //   alt: "The First Soul - Angle View"
     // },
     {
-      src: "/assets/discovery-set-img-3.png",
+      src: "/assets/discovery-set-img-3.webp",
       alt: "The First Soul - Angle View"
     },
     // {
@@ -380,7 +380,7 @@ export default function Reserve() {
         {/* IMAGE — top on mobile, right on desktop */}
         <div className="relative order-1 aspect-4/5 w-100 overflow-hidden bg-[#EAE4D9] lg:order-1 my-15 ml-4">
           <Image
-            src="/assets/Sepia-Ruhava-Solid-Perfume-Box.png"
+            src="/assets/Sepia-Ruhava-Solid-Perfume-Box.webp"
             alt="Ruhava Discovery Set luxury perfume gift box"
             fill
             priority={false}

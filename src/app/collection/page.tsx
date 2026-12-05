@@ -181,7 +181,7 @@ export default function Collection() {
     
       <div className="relative w-full max-w-8xl mx-auto aspect-10/16 hidden lg:block -mt-px  md:aspect-13/5 lg:w-full mb-12">
               <Image 
-              src="/assets/Warm-Dark-Academia-Reading-Nook.png"
+              src="/assets/Warm-Dark-Academia-Reading-Nook.webp"
               alt="The First Soul"
               fill
               sizes="100vw"
@@ -218,7 +218,7 @@ export default function Collection() {
 
             <div className="relative w-full max-w-4xl mx-auto aspect-4/5 -top-5 lg:w-full mb-0 lg:hidden block ">
         <Image 
-              src="/assets/literary-collection-hero-mobile.png"
+              src="/assets/literary-collection-hero-mobile.webp"
               alt="The First Soul"
               fill
               sizes="100vw"
@@ -272,7 +272,7 @@ export default function Collection() {
         name: "quiet chapter",
         type: "Solid Perfume",
         price: "₹ 650",
-        image: "/assets/19.png",
+        image: "/assets/19.webp",
         href: "/reserve-solid-3",
          tag: "coming soon",
       },
@@ -280,7 +280,7 @@ export default function Collection() {
         name: "first soul",
         type: "Solid Perfume",
         price: "₹ 650",
-        image: "/assets/17.png",
+        image: "/assets/17.webp",
         href: "/reserve-solid-2",
         tag: "5 of 6 remaining",
       },
@@ -289,7 +289,7 @@ export default function Collection() {
         name: "velvet verse",
         type: "Solid Perfume",
         price: "₹ 650",
-        image: "/assets/18.png",
+        image: "/assets/18.webp",
         href: "/reserve-solid-4",
         tag: "coming soon",
       },
@@ -379,16 +379,16 @@ export default function Collection() {
         name: "quiet chapter",
         type: "Eau de Toilette Spray",
         price: "₹ 1720",
-        image: "/assets/Quiet-Chapter-Cream-Label-Bottle.png",
-        href: "/products/quiet-chapter",
+        image: "/assets/Quiet-Chapter-Cream-Label-Bottle.webp",
+        href: "#",
          tag: "1 of 2 available",
       },
       {
         name: "first soul",
         type: "Eau de Toilette Spray",
         price: "₹ 1720",
-        image: "/assets/First-Soul-Perfume-Bottle-2.png",
-        href: "/products/first-soul",
+        image: "/assets/First-Soul-Perfume-Bottle-2.webp",
+        href: "#",
         tag: "Signature Scent",
       },
       
@@ -396,8 +396,8 @@ export default function Collection() {
         name: "velvet verse",
         type: "Eau de Toilette Spray",
         price: "₹ 1720",
-        image: "/assets/Velvet-Verse-Perfume-Editorial-Shot.png",
-        href: "/products/velvet-verse",
+        image: "/assets/Velvet-Verse-Perfume-Editorial-Shot.webp",
+        href: "#",
         tag: "only 2 poured",
       },
     ].map((product) => (
@@ -478,7 +478,7 @@ export default function Collection() {
         {/* IMAGE — top on mobile, right on desktop */}
         <div className="relative order-1 aspect-4/5 lg:w-full w-84 mx-4 lg:mx-0  overflow-hidden bg-[#EAE4D9] lg:order-2 ">
           <Image
-            src="/assets/ruhava-solid-product-images-7.png"
+            src="/assets/ruhava-solid-product-images-7.webp"
             alt="Ruhava Discovery Set luxury perfume gift box"
             fill
             priority={false}
@@ -537,16 +537,16 @@ export default function Collection() {
         name: "quiet chapter",
         type: "Eau de Toilette Spray",
         price: "₹ 410",
-        image: "/assets/Golden-Ruhava-Perfume-Bottle.png",
-        href: "/products/quiet-chapter",
+        image: "/assets/Golden-Ruhava-Perfume-Bottle.webp",
+        href: "#",
          tag: "1 of 2 available",
       },
       {
         name: "first soul",
         type: "Eau de Toilette Spray",
         price: "₹ 410",
-        image: "/assets/RUHAVA-First-Soul-Perfume-Bottle-2.png",
-        href: "/products/first-soul",
+        image: "/assets/RUHAVA-First-Soul-Perfume-Bottle-2.webp",
+        href: "#",
         tag: "Signature Scent",
       },
       
@@ -554,8 +554,8 @@ export default function Collection() {
         name: "velvet verse",
         type: "Eau de Toilette Spray",
         price: "₹ 410",
-        image: "/assets/Velvet-verse-Perfume-Bottle.png",
-        href: "/products/velvet-verse",
+        image: "/assets/Velvet-verse-Perfume-Bottle.webp",
+        href: "#",
         tag: "only 2 poured",
       },
     ].map((product) => (
@@ -634,7 +634,7 @@ export default function Collection() {
         {/* IMAGE — top on mobile, right on desktop */}
         <div className="relative order-1 aspect-4/5 lg:w-full w-84 mx-4 lg:mx-0  overflow-hidden bg-[#EAE4D9] lg:order-1 ">
           <Image
-            src="/assets/Laser-Engraved-UH-Silver-Compact.png"
+            src="/assets/Laser-Engraved-UH-Silver-Compact.webp"
             alt="Ruhava Discovery Set luxury perfume gift box"
             fill
             priority={false}
@@ -689,16 +689,16 @@ export default function Collection() {
         name: "quiet chapter",
         type: "Solid Perfume Refill",
         price: "₹ 620",
-        image: "/assets/Minimal-Ruhava-Solid-Perfume-Tin.png",
-        href: "/products/quiet-chapter",
+        image: "/assets/Minimal-Ruhava-Solid-Perfume-Tin.webp",
+        href: "#",
          tag: "1 of 2 available",
       },
       {
         name: "first soul",
         type: "Solid Perfume Refill",
         price: "₹ 620",
-        image: "/assets/RUHAVA-First-Soul-Tin-Lid.png",
-        href: "/products/first-soul",
+        image: "/assets/RUHAVA-First-Soul-Tin-Lid.webp",
+        href: "#",
         tag: "Signature Scent",
       },
       
@@ -706,8 +706,8 @@ export default function Collection() {
         name: "velvet verse",
         type: "Solid Perfume Refill",
         price: "₹ 620",
-        image: "/assets/Minimalist-Ruhava-Velvet-Verse-Perfume-Tin.png",
-        href: "/products/velvet-verse",
+        image: "/assets/Minimalist-Ruhava-Velvet-Verse-Perfume-Tin.webp",
+        href: "#",
         tag: "only 2 poured",
       },
     ].map((product) => (
