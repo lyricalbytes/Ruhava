@@ -77,7 +77,7 @@ export default function InwardFreightDelayPage() {
             <p
               className="
                 mx-auto mt-8 max-w-[600px]
-                font-larken text-[1.12rem] leading-[1.5]
+                font-larken text-[1.12rem] leading-normal
                 text-[#25231F]/80
                 sm:text-[1.3rem]
               "
@@ -163,7 +163,7 @@ export default function InwardFreightDelayPage() {
                 Why we are telling you now
               </p>
 
-              <h2 className="mt-5 font-larken text-[2.2rem] leading-[1] tracking-[-0.04em] sm:text-[3rem] scale-y-90">
+              <h2 className="mt-5 font-larken text-[2.2rem] leading-none tracking-[-0.04em] sm:text-[3rem] scale-y-90">
                 Because you believed early.
               </h2>
 
@@ -254,7 +254,7 @@ export default function InwardFreightDelayPage() {
               </div>
 
               <div className="mt-10 border-l border-[#25231F]/20 pl-6 sm:mt-12 sm:pl-8">
-                <p className="font-larken text-[1.25rem] leading-[1.5] text-[#25231F]/75 sm:text-[1.45rem]">
+                <p className="font-larken text-[1.25rem] leading-normal text-[#25231F]/75 sm:text-[1.45rem]">
                   And if we are going to make this journey, I would rather
                   make it honestly.
                 </p>
@@ -267,7 +267,7 @@ export default function InwardFreightDelayPage() {
                 What happens next
               </p>
 
-              <h2 className="mt-5 font-larken text-[2.2rem] leading-[1] tracking-[-0.04em] sm:text-[3rem] scale-y-90">
+              <h2 className="mt-5 font-larken text-[2.2rem] leading-none tracking-[-0.04em] sm:text-[3rem] scale-y-90">
                 We keep moving.
               </h2>
 

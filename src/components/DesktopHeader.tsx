@@ -19,11 +19,21 @@ const mainNavItems = [
   
   // { name: "SHOP", href: "/#" },
   // { name: "LITTÉRAIRE COLLECTION", href: "/the-creation" },
-   { name: "LA COLLECTION LITTÉRAIRE", href: "/the-creation" },
+  { name: "FASHION", href: "/the-hoodie" },
+  { name: "DEMI-FINE JEWELLERY", href: "/collection-2" },
+    { name: "FRAGRANCE", href: "/collection" },
+  //  { name: "LA COLLECTION LITTÉRAIRE", href: "/the-creation" },
+  //  { name: "SHOP", href: "/shop-all" },
+  // { name: "FRAGRANCE", href: "/the-creation" },
   // { name: "JEWELLERY", href: "#" },
   // { name: "FRAGRANCE", href: "/the-creation" },
   // Shop all, New Arrivals, Bestsellers, Gift Sets, 
-      { name: "RUHAVA IMPACT", href: "/ruhava-impact" },
+      //  { name: "RUHAVA IMPACT", href: "/ruhava-impact" },
+      
+      // { name: "DISCOVERY SET", href: "/discovery-set" },
+      // { name: "DISCOVERY SET", href: "/discovery-set" },
+      // { name: "FIND US", href: "/find-us" },
+      // { name: "RUHAVA IMPACT", href: "/ruhava-impact" },
   // { name: "LA COLLECTION LITTÉRAIRE", href: "/" },
   // { name: "LA COLLECTION SOUVENIR", href: "/" },
   // { name: "LA COLLECTION HÉRITAGE", href: "/" },
@@ -34,14 +44,15 @@ const mainNavItems = [
   // { name: "HÉRITAGE", href: "#" },
   // { name: "NOCTURNE", href: "#" },
   // { name: "ALLIANCES", href: "#" },
-      { name: "FIND US", href: "/find-us" },
-  { name: "THE MAISON", href: "/the-house" },
+      
+  // { name: "THE MAISON", href: "/the-house" },
   // { name: "THE HOUSE", href: "/the-house" },
   
 ];
 
 const secondaryNavItems = [
-  { name: "THE FOUNDER", href: "/#" },
+  // { name: "THE FOUNDER", href: "/#" },
+  { name: "ABOUT RUHAVA", href: "/#" },
 ];
 
 // Inside your DesktopHeader component:

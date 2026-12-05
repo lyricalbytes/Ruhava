@@ -85,7 +85,7 @@ const footerOpacity = useTransform(scrollYProgress, [0.8, 1], [0, 1]);
 const footerScale = useTransform(scrollYProgress, [0.8, 1], [0.95, 1]);
 
   return (
-    <div ref={sectionRef} className="relative z-20 -mt-px bg-charcoal h-[78vh] w-full overflow-hidden border-b border-ivory/5">
+    <div ref={sectionRef} className="relative z-20 -mt-px bg-charcoal h-[78vh] w-full overflow-hidden border-ivory/5">
       <Link href={href} scroll={scroll} passHref>
         <section className="relative h-full w-full flex items-center justify-center cursor-pointer overflow-hidden px-8">
           
@@ -116,7 +116,7 @@ const footerScale = useTransform(scrollYProgress, [0.8, 1], [0.95, 1]);
               //  whileInView={{ opacity: 1, y: 0 }}
               //  transition={{ duration: 1.5, ease: [0.19, 1, 0.22, 1], delay: 0.2 }}
               //  viewport={{ once: true }}
-                className="text-[26px] lg:text-[32px] scale-y-85  font-larken tracking-tight font-normal  text-ivory mb-5 leading-[1.1]"
+                className="text-[26px] lg:text-[32px] scale-y-90  font-larken tracking-tight font-normal  text-ivory mb-5 leading-[1.1]"
               // className="text-[22px] lg:text-[28px] scale-y-85 tracking-widest font-larken uppercase font-medium  text-ivory mb-5 leading-[1.1]"
             >
               {title}
@@ -195,7 +195,8 @@ export default function Home() {
       
       {/* 4. HEADER: Lower Z than Widgets */}
       <header className="fixed top-0 left-0 w-full z-100">
-        <AnnouncementBar />
+        <div className="py-1 bg-charcoal"></div>
+        {/* <AnnouncementBar /> */}
         <DesktopHeader />
         <MobileHeader />
       </header>
@@ -204,9 +205,10 @@ export default function Home() {
       
 
       {/* 6. SCROLLING CONTENT: Slides up over the Footer */}
-      <div ref={mainContentRef} className="text-ivory top-6 bg-charcoal flex flex-col relative z-30  shadow-[0_50px_100px_rgba(0,0,0,0.5)] pt-8 lg:pt-24">
+      <div ref={mainContentRef} className="text-ivory top-6 bg-charcoal flex flex-col relative z-30  shadow-[0_50px_100px_rgba(0,0,0,0.5)] pt-8 lg:pt-18">
         
 
+        
         
         
 
@@ -214,26 +216,58 @@ export default function Home() {
           // image="/assets/s1new.webp"
           // image="/assets/concrete2new.png"
           // image="/assets/navratri-campaign.webp"
-          image="/assets/Celebrations.webp"
+          // image="/assets/Celebrations.webp"
+          // image="/assets/Quiet-Chapter-Solid-Perfume-Still-Life.png"
+          image="/assets/Designer-5-2.jpeg"
           // subtitle="The First Soul"
-          subtitle="LA COLLECTION LITTÉRAIRE"
+          // subtitle="LA COLLECTION LITTÉRAIRE"
+          subtitle="FRAGRANCE"
           // subtitle="LITTÉRAIRE"
           // title={<>Wearable Poetry. Carry your Universe <br className="hidden lg:hidden" /> in your pocket.</>}
-          title={<>Carry your Universe <br className="hidden lg:hidden" /> in your pocket.</>}
+          // title={<>Carry your Universe <br className="hidden lg:hidden" /> in your pocket.</>}
+          title={<>Wear the poetry <br className="hidden lg:hidden" /> you cannot speak.</>}
           cta="Discover"
-          href="#expressions"
+          href="/collection"
           // href="/reserve-bundle"
           // href="/reserve-solid"
         />
 
+        <ParallaxSection 
+          image="/assets/website-banner-image-november.png"
+          // subtitle="The House"
+          subtitle="DISCOVERY COFFRET"
+          title={<>Bottled memories for <br className="hidden lg:hidden" /> your favourite people.</>}
+          cta="Customise"
+          href="/discovery-set"
+        />
+
+        <ParallaxSection 
+          image="/assets/Dreamy-Café-Moments.png"
+          // subtitle="The House"
+          subtitle="DEMI-FINE JEWELLERY"
+          title={<>Carry delicate petals <br className="hidden lg:hidden" /> through still hours.</>}
+          cta="Adorn"
+          href="/collection-2"
+        />
+
+        <ParallaxSection 
+          image="/assets/misty-ranch-morning-hoodie-2.png"
+          // subtitle="The House"
+          subtitle="FASHION"
+          title={<>Wrap yourself in <br className="hidden lg:hidden" /> unspoken, heavy grace.</>}
+          cta="Inhabit"
+          href="/"
+        />
+
         
         
+ 
           
-         <Pounce variant="hero"  />
+         {/* <Pounce variant="hero"  /> */}
          
 
           
-         <BestSellers />
+         {/* <BestSellers /> */}
          
 
          <FirstSoulLayeringBalm />

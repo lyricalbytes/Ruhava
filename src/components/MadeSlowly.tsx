@@ -50,7 +50,7 @@ export default function MadeSlowly() {
       id="made-slowly"
       className="relative overflow-hidden bg-pastel pb-0 sm:py-28 lg:py-0"
     >
-      <div className="mx-auto grid max-w-[1450px] lg:pb-0 pb-20 grid-cols-1 items-center gap-12 px-0 sm:px-8 lg:grid-cols-[1fr_1.1fr] lg:gap-16 lg:px-0">
+      <div className="mx-auto grid max-w-[1450px] lg:pb-0 pb-20 grid-cols-1 items-center gap-12 px-0 sm:px-8 lg:grid-cols-[1fr_1.1fr] lg:gap-16 lg:px-0 hidden">
         
         {/* IMAGE — FIRST ON MOBILE, RIGHT ON DESKTOP */}
         {/* <motion.div
@@ -195,6 +195,7 @@ export default function MadeSlowly() {
     sm:py-20
     lg:px-30
     lg:py-17.5
+    hidden
   "
 >
   <div className="mx-auto max-w-[1400px]">
@@ -236,7 +237,7 @@ export default function MadeSlowly() {
               lg:text-[2.5rem]
             "
           >
-            05%
+            07%
           </span>
 
           <span
@@ -473,7 +474,7 @@ export default function MadeSlowly() {
       {/* SCENT WORLD — FIRST SOUL */}
 <section
   id="scent-world"
-  className="relative bg-pastel px-0 pb-15 sm:px-8 sm:py-28 lg:px-0 lg:py-0"
+  className="relative bg-pastel px-0 pb-15 sm:px-8 sm:py-28 lg:px-0 lg:py-0 hidden"
 >
   <div className="mx-auto grid max-w-[1450px] grid-cols-1 items-center gap-12 sm:gap-16 lg:grid-cols-[1.21fr_1fr] lg:gap-24 xl:gap-32 pb-10 lg:pb-0">
 
@@ -588,6 +589,7 @@ export default function MadeSlowly() {
     lg:px-30
     lg:pb-24
     lg:pt-24
+    hidden
   "
 >
   <div className="mx-auto max-w-[1400px]">
@@ -902,6 +904,7 @@ export default function MadeSlowly() {
     
     lg:py-36
     lg:px-30
+    hidden
   "
 >
   <div className="mx-auto max-w-[1400px] lg:-mt-40">
@@ -1455,6 +1458,7 @@ No unnecessary bulk.
     lg:pb-24
     lg:-mt-50
     -mt-25
+    hidden
   "
 >
   <div className="mx-auto max-w-[1100px]">

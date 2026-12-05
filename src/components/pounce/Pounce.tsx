@@ -69,14 +69,23 @@ const countdown = useMemo(() => {
   const soldOut = config.status === "SOLD_OUT";
   const open = config.status === "OPEN";
 
-  const progress = useMemo(() => {
-    if (soldOut) return 1;
+  // const progress = useMemo(() => {
+  //   if (soldOut) return 1;
 
-    return Math.min(
-      Math.max(config.pounceProgress, 0.0833),
-      0.96
-    );
-  }, [config.pounceProgress, soldOut]);
+  //   return Math.min(
+  //     Math.max(config.pounceProgress, 0.0833),
+  //     0.96
+  //   );
+  // }, [config.pounceProgress, soldOut]);
+
+  const progress = useMemo(() => {
+  if (soldOut) return 1;
+
+  return Math.min(
+    Math.max(config.claimedUnits / config.totalUnits, 0.0833),
+    0.96
+  );
+}, [config.claimedUnits, config.totalUnits, soldOut]);
 
   const handleJoin = () => {
     if (joined) return;
@@ -124,7 +133,7 @@ const countdown = useMemo(() => {
               The Pounce
             </p>
 
-            <h2 className="font-larken text-2xl tracking-tight text-[#25231F] sm:text-3xl md:text-4xl scale-y-90">
+            <h2 className="font-larken text-2xl tracking-tight text-[#25231F] sm:text-3xl md:text-[30px] scale-y-90">
               {/* Kiri is getting closer. */}
               Kiri has made her first move.
               
@@ -134,7 +143,8 @@ const countdown = useMemo(() => {
 
           <div className="text-right">
             <p className="font-lato text-[10px] uppercase tracking-[0.22em] text-[#777168]">
-              Claimed
+              {/* Claimed */}
+              Acquired
             </p>
 
             <p className="mt-1 font-larken text-xl text-[#25231F] sm:text-2xl">
@@ -198,7 +208,7 @@ const countdown = useMemo(() => {
       key="open"
       initial={{ opacity: 0, y: 8 }}
       animate={{ opacity: 1, y: 0 }}
-      className="mb-10 border-y border-[#E1DDD5] py-6 text-center sm:mb-14 sm:py-8"
+      className="mb-10 border-y border-[#E1DDD5] py-6 text-center sm:mb-14 sm:py-8 hidden"
     >
       <p className="font-lato text-[9px] uppercase tracking-[0.28em] text-[#777168]">
         The First Edition
@@ -245,7 +255,11 @@ const countdown = useMemo(() => {
             />
 
             {/* Golden leaf */}
-            <GoldenLeaf captured={leapFinished} />
+            {/* <GoldenLeaf captured={leapFinished} /> */}
+            <GoldenLeaf
+  progress={progress}
+  captured={soldOut}
+/>
           </div>
         </div>
 
@@ -285,7 +299,7 @@ const countdown = useMemo(() => {
               >
                 <p className="font-lato text-xs tracking-wide text-[#777168]">
                   {/* Twelve Pieces. Five Expressions. One First Pounce. */}
-                  The first piece of La Collection Littéraire has found its home. <span className="text-[#25231F]">11 pieces remain.</span>
+                  The first piece of La Collection Littéraire has found its home. <span className="text-[#25231F]">5 pieces remain.</span>
                   {/* <b>11 pieces remain.</b> */}
 
                 </p>
@@ -326,6 +340,7 @@ const countdown = useMemo(() => {
                 onClick={handleJoin}
                 disabled={joined}
                 className="
+                hidden
                 cursor-pointer
                   border border-[#25231F]
                   px-5 py-3

@@ -31,7 +31,7 @@ export interface PounceConfig {
 export const pounceConfig: PounceConfig = {
   status: "LOCKED",
 
-  totalUnits: 12,
+  totalUnits: 6,
   claimedUnits: 1,
 
   pounceProgress: 0.04,

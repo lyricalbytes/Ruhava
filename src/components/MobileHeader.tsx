@@ -21,8 +21,18 @@ const mainNavItems = [
   
   // { name: "SHOP", href: "/#" },
   //  { name: "LITTÉRAIRE COLLECTION", href: "/the-creation" },
-   { name: " LA COLLECTION LITTÉRAIRE", href: "/the-creation" },
-       { name: "RUHAVA IMPACT", href: "/ruhava-impact" },
+  { name: "FASHION", href: "/the-hoodie" },
+  { name: "DEMI-FINE JEWELLERY", href: "/collection-2" },
+  { name: "FRAGRANCE", href: "/collection" },
+  //  { name: "LA COLLECTION LITTÉRAIRE", href: "/the-creation" },
+  // { name: "SHOP", href: "/shop-all" },
+  // { name: "FRAGRANCE", href: "/the-creation" },
+      //  { name: "RUHAVA IMPACT", href: "/ruhava-impact" },
+      
+      // { name: "DISCOVERY SET", href: "/discovery-set" },
+      // { name: "DISCOVERY SET", href: "/discovery-set" },
+      // { name: "FIND US", href: "/find-us" },
+      // { name: "RUHAVA IMPACT", href: "/ruhava-impact" },
   // { name: "LITTÉRAIRE", href: "/the-creation" },
   // { name: "RESERVE", href: "/reserve-solid" },
   // { name: "LA COLLECTION LITTÉRAIRE", href: "/" },
@@ -35,14 +45,15 @@ const mainNavItems = [
   // { name: "HÉRITAGE", href: "#" },
   // { name: "NOCTURNE", href: "#" },
   // { name: "ALLIANCES", href: "#" },
-      { name: "FIND US", href: "/find-us" },
-  { name: "THE MAISON", href: "/the-house" },
+      
+  // { name: "THE MAISON", href: "/the-house" },
   // { name: "THE HOUSE", href: "/the-house" },
   
 ];
 
 const secondaryNavItems = [
-  { name: "THE FOUNDER", href: "/founder" },
+  // { name: "THE FOUNDER", href: "/founder" },
+  { name: "ABOUT RUHAVA", href: "/founder" },
 ];
 
 export default function MobileHeader() {
@@ -94,7 +105,7 @@ export default function MobileHeader() {
               width={400}
               height={400}
               alt="Ruhava"
-              className="w-28 max-w-md mx-auto my-2"
+              className="w-26 max-w-md mx-auto my-2"
                />
         </Link>
 

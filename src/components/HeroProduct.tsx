@@ -7,7 +7,7 @@ export default function FirstSoulLayeringBalm() {
   return (
     <section
       id="first-soul"
-      className="relative z-20 overflow-visible bg-[#F9F8F3] pb-20 pt-0 sm:px-8 sm:pb-28 lg:px-12 lg:pb-[70px]"
+      className="relative hidden z-20 overflow-visible bg-[#F9F8F3] pb-20 pt-0 sm:px-8 sm:pb-28 lg:px-12 lg:pb-[70px]"
     >
 
         

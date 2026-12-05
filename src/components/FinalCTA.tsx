@@ -19,6 +19,7 @@ export default function FinalCTA() {
         lg:px-12
         lg:pb-30
         lg:pt-20
+        hidden
       "
     >
       <div className="mx-auto max-w-[1000px] text-center">
@@ -211,8 +212,9 @@ export default function FinalCTA() {
               
             "
           >
-            <b>Early believers get cost pricing:</b> Available for a limited time on selected products and quantities only. Promotional pricing is subject to availability and cannot be combined with other offers unless stated otherwise.
-            <br />
+            {/* <b>Early believers get cost pricing:</b> Available for a limited time on selected products and quantities only. Promotional pricing is subject to availability and cannot be combined with other offers unless stated otherwise. */}
+            {/* <b>Early believers get 30% off:</b> Available for a limited time on selected products and quantities only. Promotional pricing is subject to availability and cannot be combined with other offers unless stated otherwise.
+            <br /> */}
 
           </p>
 
@@ -245,8 +247,8 @@ export default function FinalCTA() {
               
             "
           >
-            <b>Double shop, get first order free:</b> Place two qualifying orders during the offer period to receive the value of your first qualifying order back to your original payment method, subject to the offer conditions. One offer per customer; cancelled, refunded, duplicate, or fraudulent orders do not qualify.
-            <br />
+            {/* <b>Double shop, get first order free:</b> Place two qualifying orders during the offer period to receive the value of your first qualifying order back to your original payment method, subject to the offer conditions. One offer per customer; cancelled, refunded, duplicate, or fraudulent orders do not qualify.
+            <br /> */}
 
           </p>
 
@@ -313,7 +315,7 @@ export default function FinalCTA() {
               
             "
           >
-            <b>Creator rewards · #RuhavaRitual:</b> Create a qualifying public Reel featuring your Ruhava ritual and tag @RuhavaOfficial with <b>#RuhavaRitual</b>. Rewards are <b>11% on your Reel, 21% at 5,000 verified views, and 101% at 50,000 verified views</b>. Only the highest qualifying tier applies. Rewards are returned to the original payment method after verification. Content must remain live and comply with applicable platform rules and disclosure requirements. Additional eligibility, verification and reward limits apply.
+            <b>Creator rewards · #RuhavaRitual:</b> Create a qualifying public Reel featuring your Ruhava ritual and tag @RuhavaOfficial with <b>#RuhavaRitual</b>. Rewards are <b>11% on your Reel, 21% at 5,000 verified views, and 100% at 50,000 verified views</b>. Only the highest qualifying tier applies. Rewards are returned to the original payment method after verification. Content must remain live and comply with applicable platform rules and disclosure requirements. Additional eligibility, verification and reward limits apply.
             <br />
 
           </p>

@@ -43,7 +43,7 @@ export default function Footer() {
             The Collection
           </h2>
             <ul className="space-x-4 text-grey font-lato text-[14px] space-y-0.5">
-            <li><Link href="/the-creation" className="hover:underline">The First Soul</Link></li>
+            <li><Link href="/the-creation" className="hover:underline">La Collection Littéraire</Link></li>
             <li><Link href="/reserve" className="hover:underline">Request Allocation</Link></li>
             <li><Link href="/craftsmanship" className="hover:underline">Art of Gifting</Link></li>
             <li><Link href="/faq" className="hover:underline">Common Inquiries</Link></li>
@@ -81,7 +81,7 @@ export default function Footer() {
 
           <nav className='mb-14 mx-5'>
           <h2 className='text-ivory scale-y-85 font-larken tracking-widest text-[13px] py-0.5 uppercase'>
-            The House of Ruhava
+           Maison Ruhava
           </h2>
             <ul className="space-x-4 text-grey font-lato text-[14px] space-y-0.5">
               

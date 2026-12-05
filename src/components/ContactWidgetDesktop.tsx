@@ -75,8 +75,8 @@ export default function ContactWidget() {
             Current Allocation
           </h2>
               <p className='space-x-4 text-grey font-lato text-[14px] leading-relaxed'>
-                The First Soul is currently available exclusively <br />
-                through our digital atelier. Each flacon is hand- <br />
+                First Soul is currently available exclusively <br />
+                through our digital atelier. Each vessel is hand- <br />
                 filled and numbered in our studio.
               </p>
 

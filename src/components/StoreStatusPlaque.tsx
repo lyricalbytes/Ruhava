@@ -26,6 +26,7 @@ export default function StoreStatusPlaque() {
   lg:top-[0.86%]
   lg:w-[300px]
   lg:translate-x-0
+  hidden
   "
 >
 

@@ -137,7 +137,7 @@ export default function ContactWidgetMobile() {
           <AccordionItem title="Current Allocation">
               <p className='space-x-4 text-grey font-lato text-[14px] leading-relaxed'>
                 RUHAVA creations are currently available exclusively online. 
-                The First Soul: Edition of 50. 
+                First Soul: Edition of 50. 
                 <br /><br />
                 <Link href="/reserve" className="underline underline-offset-4 hover:decoration-0">Check Availability</Link>
               </p>

@@ -24,6 +24,40 @@ soldOut?: boolean;
 }
 
 const products: Product[] = [
+  
+
+  {
+    id: "literary-trio",
+    // name: "Fragrance Layering Balm - The Literary Trio",
+    name: "Fragrance Layering Balm - The 24-Hour Scent Cycle",
+    // subtitle: "First Soul + Quiet Chapter + Velvet",
+    // subtitle: "Morning + Evening + Night",
+    subtitle: "Free 10gm Palette on next pounce*",
+    size: "3 × 5 gm",
+    image: "/assets/b-img-1-try-2.webp",
+    href: "https://rzp.io/rzp/G3Y3UOB",
+    price: "₹399",
+    originalPrice: "₹599",
+    // price: "₹1000",
+    // originalPrice: "₹1200",
+    buttonText: "Pre-order Now",
+    badge: "ONLY 2 to be MADE",
+  },
+
+  {
+    id: "quiet-velvet",
+    name: "Fragrance Layering Balm - Day & Night Combo",
+    // subtitle: "Quiet Chapter + Velvet Verse",
+    subtitle: "Urban Mornings + Self-Care Evenings",
+    size: "2 × 5 gm",
+    image: "/assets/quiet-velvet-duo.webp",
+    href: "https://rzp.io/rzp/G3Y3UOB",
+    price: "₹295",
+    originalPrice: "₹399",
+    buttonText: "Pre-order Now",
+    badge: "ONLY 2 to be MADE",
+  },
+
   {
     id: "quiet-chapter",
     name: "Fragrance Layering Balm - Quiet Chapter",
@@ -41,22 +75,6 @@ const products: Product[] = [
   },
 
   {
-    id: "literary-trio",
-    // name: "Fragrance Layering Balm - The Literary Trio",
-    name: "Fragrance Layering Balm - The 24-Hour Scent Cycle",
-    // subtitle: "First Soul + Quiet Chapter + Velvet",
-    // subtitle: "Morning + Evening + Night",
-    subtitle: "Free 10gm Palette on next pounce*",
-    size: "3 × 5 gm",
-    image: "/assets/b-img-1-try-2.webp",
-    href: "https://rzp.io/rzp/G3Y3UOB",
-    price: "₹399",
-    originalPrice: "₹599",
-    buttonText: "Pre-order Now",
-    badge: "ONLY 2 to be MADE",
-  },
-
-  {
     id: "velvet-verse",
     name: "Fragrance Layering Balm - Velvet Verse",
     // subtitle: "French Vanilla · Soft · Creamy",
@@ -71,19 +89,7 @@ const products: Product[] = [
     badge: "ONLY 2 to be MADE",
   },
 
-  {
-    id: "quiet-velvet",
-    name: "Fragrance Layering Balm - Day & Night Combo",
-    // subtitle: "Quiet Chapter + Velvet Verse",
-    subtitle: "Urban Mornings + Self-Care Evenings",
-    size: "2 × 5 gm",
-    image: "/assets/quiet-velvet-duo.webp",
-    href: "https://rzp.io/rzp/G3Y3UOB",
-    price: "₹299",
-    originalPrice: "₹399",
-    buttonText: "Pre-order Now",
-    badge: "ONLY 2 to be MADE",
-  },
+  
 
   {
     id: "first-soul",
@@ -108,8 +114,11 @@ const products: Product[] = [
     size: "8 ml",
     image: "/assets/thefirstsouledp19.webp",
     href: "#",
-    price: "₹500",
-    originalPrice: "₹700",
+    // price: "₹400",
+    // originalPrice: "₹700",
+    price: "₹590",
+    originalPrice: "₹800",
+
     // buttonText: "Sold Out",
     buttonText: "Notify me when available",
     badge: "FULLY CLAIMED",
@@ -117,20 +126,7 @@ const products: Product[] = [
 
   
 
-  {
-    id: "first-soul-10gm",
-    name: "Fragrance Layering Balm - First Soul",
-    // subtitle: "Coffee · Vanilla · Memory",
-    // subtitle: "Midnight Café · Memory",
-    subtitle: "Indulgent · Rich · Winter Wear",
-    size: "10 gm",
-    image: "/assets/first-soul-10gm.webp",
-    href: "#",
-    price: "₹400",
-    originalPrice: "₹600",
-    buttonText: "Coming Soon",
-    badge: "New Arrival",
-  },
+  
 
   
 
@@ -148,13 +144,32 @@ const products: Product[] = [
     size: "5 gm",
     image: "/assets/Minimalist Balm Jar with RR Monogram Lid.webp",
     href: "#",
-    price: "₹300",
-    originalPrice: "₹500",
+    // price: "₹300",
+    // originalPrice: "₹500",
+    price: "₹549",
+    originalPrice: "₹800",
     buttonText: "Coming Soon",
     badge: "New Arrival",
   },
 
   
+
+  {
+    id: "first-soul-10gm",
+    name: "Fragrance Layering Balm - First Soul",
+    // subtitle: "Coffee · Vanilla · Memory",
+    // subtitle: "Midnight Café · Memory",
+    subtitle: "Indulgent · Rich · Winter Wear",
+    size: "10 gm",
+    image: "/assets/first-soul-10gm.webp",
+    href: "#",
+    // price: "₹400",
+    // originalPrice: "₹600",
+    price: "₹349",
+    originalPrice: "₹600",
+    buttonText: "Coming Soon",
+    badge: "New Arrival",
+  },
 
   
 
@@ -167,8 +182,10 @@ const products: Product[] = [
     size: "15 gm",
     image: "/assets/Concrete2.webp",
     href: "#",
-    price: "₹600",
-    originalPrice: "₹800",
+    // price: "₹600",
+    // originalPrice: "₹800",
+    price: "₹499",
+    originalPrice: "₹700",
     buttonText: "Coming Soon",
     badge: "New Arrival",
   },
@@ -287,7 +304,7 @@ lg:px-30
   leading-[0.78]
   tracking-[-0.055em]
   text-[#25231F]
-  lg:text-[2.5rem]
+  lg:text-[2rem]
   scale-y-90
 "
               >

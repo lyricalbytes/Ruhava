@@ -11,13 +11,15 @@ const announcements = [
   },
   {
     id: "early-believers",
-    text: "EARLY BELIEVERS GET PURE COST PRICING.",
+    // text: "EARLY BELIEVERS GET PURE COST PRICING.",
+    text: "EARLY BELIEVERS GET 30% OFF.",
     cta: "SHOP NOW",
     href: "#expressions",
   },
   {
     id: "double-shop",
-    text: "DOUBLE SHOP, GET YOUR FIRST ORDER FREE!",
+    // text: "DOUBLE SHOP, GET YOUR FIRST ORDER FREE!",
+    text: "SET COST FULLY REDEEMABLE ON 50ML FLACON!",
     cta: "SHOP NOW",
     href: "#expressions",
   },

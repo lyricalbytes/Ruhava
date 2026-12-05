@@ -16,6 +16,7 @@ export default function FestiveEdit() {
         sm:py-28
         lg:px-0
         lg:py-0
+        hidden
       "
     >
       <div
@@ -204,7 +205,8 @@ export default function FestiveEdit() {
               "
             >
                 {/* Discover the Festive Edit */}
-              the Festive Edit · ₹499
+              {/* the Festive Edit · ₹499 */}
+              the Festive Edit
               <span className="ml-3 text-[0.8rem] hidden">
                 →
               </span>
@@ -279,7 +281,7 @@ export default function FestiveEdit() {
           tracking-[-0.04em]
           text-[#25231F]
           sm:text-[3.4rem]
-          lg:text-[2rem]
+          lg:text-[1.5rem]
           text-center
           scale-y-90
         "
@@ -1234,7 +1236,7 @@ export default function FestiveEdit() {
             lg:text-[2.5rem]
           "
         >
-          101%
+          100%
         </span>
 
         <p

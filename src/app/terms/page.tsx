@@ -288,102 +288,102 @@ const sections = [
     ),
   },
 
-  {
-    number: "10",
-    title: "Offer — Early Believers / Pure Cost Pricing",
-    content: (
-      <>
-        <p>
-          <strong>EARLY BELIEVERS · PURE COST PRICING</strong>
-        </p>
+  // {
+  //   number: "10",
+  //   title: "Offer — Early Believers / Pure Cost Pricing",
+  //   content: (
+  //     <>
+  //       <p>
+  //         <strong>EARLY BELIEVERS · PURE COST PRICING</strong>
+  //       </p>
 
-        <p>
-          The Early Believers offer is a limited promotional pricing programme
-          for qualifying customers during the promotional period announced by
-          Ruhava.
-        </p>
+  //       <p>
+  //         The Early Believers offer is a limited promotional pricing programme
+  //         for qualifying customers during the promotional period announced by
+  //         Ruhava.
+  //       </p>
 
-        <p>
-          Under this offer, eligible products may be made available at or near
-          their qualifying cost basis rather than their standard promotional
-          or retail price.
-        </p>
+  //       <p>
+  //         Under this offer, eligible products may be made available at or near
+  //         their qualifying cost basis rather than their standard promotional
+  //         or retail price.
+  //       </p>
 
-        <p>
-          Unless expressly stated on the relevant campaign or checkout page,
-          "pure cost" does not mean that Ruhava is providing products free of
-          applicable taxes, payment charges or other mandatory charges.
-        </p>
+  //       <p>
+  //         Unless expressly stated on the relevant campaign or checkout page,
+  //         "pure cost" does not mean that Ruhava is providing products free of
+  //         applicable taxes, payment charges or other mandatory charges.
+  //       </p>
 
-        <p>
-          Eligibility, product availability, quantity limits, promotional
-          dates and qualifying products will be stated on the relevant offer
-          page or campaign communication.
-        </p>
+  //       <p>
+  //         Eligibility, product availability, quantity limits, promotional
+  //         dates and qualifying products will be stated on the relevant offer
+  //         page or campaign communication.
+  //       </p>
 
-        <p>
-          The offer may not be combined with other discounts, promotional
-          codes, creator rewards or complimentary-product offers unless
-          expressly stated.
-        </p>
+  //       <p>
+  //         The offer may not be combined with other discounts, promotional
+  //         codes, creator rewards or complimentary-product offers unless
+  //         expressly stated.
+  //       </p>
 
-        <p>
-          Ruhava may restrict multiple purchases where reasonably necessary to
-          prevent abuse, resale or automated purchasing.
-        </p>
-      </>
-    ),
-  },
+  //       <p>
+  //         Ruhava may restrict multiple purchases where reasonably necessary to
+  //         prevent abuse, resale or automated purchasing.
+  //       </p>
+  //     </>
+  //   ),
+  // },
 
-  {
-    number: "11",
-    title: "Offer — Double Shop, Get Your First Order Free",
-    content: (
-      <>
-        <p>
-          <strong>DOUBLE SHOP · GET YOUR FIRST ORDER FREE</strong>
-        </p>
+  // {
+  //   number: "11",
+  //   title: "Offer — Double Shop, Get Your First Order Free",
+  //   content: (
+  //     <>
+  //       <p>
+  //         <strong>DOUBLE SHOP · GET YOUR FIRST ORDER FREE</strong>
+  //       </p>
 
-        <p>
-          This promotional offer is available only during the promotional
-          period communicated by Ruhava and is subject to the eligibility
-          requirements displayed with the offer.
-        </p>
+  //       <p>
+  //         This promotional offer is available only during the promotional
+  //         period communicated by Ruhava and is subject to the eligibility
+  //         requirements displayed with the offer.
+  //       </p>
 
-        <p>
-          To qualify, the customer must complete{" "}
-          Place two separate qualifying orders during the promotional period. Once the second order has been successfully delivered and neither order has been cancelled, returned, or refunded, the value of the first qualifying order will be returned to the original payment method.
-        </p>
+  //       <p>
+  //         To qualify, the customer must complete{" "}
+  //         Place two separate qualifying orders during the promotional period. Once the second order has been successfully delivered and neither order has been cancelled, returned, or refunded, the value of the first qualifying order will be returned to the original payment method.
+  //       </p>
 
-        <p>
-          Once the qualifying conditions have been verified, Ruhava will issue
-          the applicable benefit against the eligible first order, subject to
-          the maximum value of <strong>₹500</strong>.
-        </p>
+  //       <p>
+  //         Once the qualifying conditions have been verified, Ruhava will issue
+  //         the applicable benefit against the eligible first order, subject to
+  //         the maximum value of <strong>₹500</strong>.
+  //       </p>
 
-        <p>
-          Only one "first order" may qualify per customer, household, payment
-          method, shipping address, email address and/or account, as applicable
-          to the campaign.
-        </p>
+  //       <p>
+  //         Only one "first order" may qualify per customer, household, payment
+  //         method, shipping address, email address and/or account, as applicable
+  //         to the campaign.
+  //       </p>
 
-        <p>
-          The offer cannot be transferred, exchanged for cash, sold or combined
-          with another promotional offer unless expressly stated.
-        </p>
+  //       <p>
+  //         The offer cannot be transferred, exchanged for cash, sold or combined
+  //         with another promotional offer unless expressly stated.
+  //       </p>
 
-        <p>
-          Cancelled, refunded, fraudulent, duplicate or otherwise ineligible
-          orders do not qualify.
-        </p>
+  //       <p>
+  //         Cancelled, refunded, fraudulent, duplicate or otherwise ineligible
+  //         orders do not qualify.
+  //       </p>
 
-        <p>
-          Ruhava reserves the right to verify eligibility and reject
-          transactions reasonably suspected of promotional abuse.
-        </p>
-      </>
-    ),
-  },
+  //       <p>
+  //         Ruhava reserves the right to verify eligibility and reject
+  //         transactions reasonably suspected of promotional abuse.
+  //       </p>
+  //     </>
+  //   ),
+  // },
 
   {
     number: "12",
@@ -418,7 +418,7 @@ const sections = [
             </div>
 
             <div className="px-3 py-6 text-center">
-              <p className="font-larken text-3xl">101%</p>
+              <p className="font-larken text-3xl">100%</p>
               <p className="mt-2 font-lato text-[8px] uppercase tracking-[0.2em] text-[#777168]">
                 At 50K Views
               </p>
@@ -439,7 +439,7 @@ const sections = [
 
         <p>
           For example, reaching the 50,000-view tier does not result in
-          11% + 21% + 101%. The applicable reward is the highest qualifying
+          11% + 21% + 100%. The applicable reward is the highest qualifying
           tier only.
         </p>
 
@@ -901,7 +901,7 @@ export default function TermsPage() {
       {/* HERO */}
 
       <header className="fixed top-0 left-0 w-full z-100">
-              <AnnouncementBar />
+              {/* <AnnouncementBar /> */}
               <DesktopHeader />
               <MobileHeader />
             </header>
@@ -991,7 +991,7 @@ export default function TermsPage() {
           </p>
 
           <p className="mt-4 max-w-[650px] font-lato text-[0.72rem] leading-[1.7] text-[#777168]">
-            Last updated: 18 October 2026. Please check this page periodically
+            Last updated: 03 November 2026. Please check this page periodically
             for the current version of these terms.
           </p>
         </div>

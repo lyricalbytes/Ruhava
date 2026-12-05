@@ -19,7 +19,8 @@ export default function Kiri({
     <motion.div
       className="absolute bottom-0 z-20"
       animate={{
-        left: `calc(${clampedProgress * 100}% - 64px)`,
+        // left: `calc(83.33% - 64px)`,
+        left: `calc(${(1 - clampedProgress) * 100}% - 64px)`,
       }}
       transition={{
         duration: 1.2,
@@ -31,7 +32,7 @@ export default function Kiri({
         }
       }}
     >
-      <div className="kiri-viewport">
+      <div className="kiri-viewport scale-x-[-1]">
         <img
           src="/kiri/idle-sprite.png"
           alt=""

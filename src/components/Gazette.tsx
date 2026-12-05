@@ -85,7 +85,7 @@ export default function RuhavaGazette() {
   return (
     <section
       id="announcements"
-      className="relative overflow-hidden bg-[#F9F8F3] px-5 py-0 text-[#25231F] sm:px-8 sm:py-28 lg:px-30 lg:py-0"
+      className="relative overflow-hidden bg-[#F9F8F3] px-5 py-0 text-[#25231F] sm:px-8 sm:py-28 lg:px-30 lg:py-0 hidden"
     >
       <div className="mx-auto max-w-[1380px]">
         {/* Masthead */}
